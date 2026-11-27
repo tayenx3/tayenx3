@@ -1,6 +1,6 @@
 # hi!
 
-> **NOTE:** im going to be more active on [codeberg](https://codeberg.org/viviz)
+> **NOTE:** im going to be more active on [codeberg](https://codeberg.org/mxxlow)
 
 <div align="center">
   <img src="https://img.shields.io/badge/main%20language-Rust-orange.svg" alt="main language: Rust">
@@ -29,6 +29,6 @@ i'm a young rustacean trying to explore compilers, language design and also game
 - most of my more "impressive" works are private though
 
 ## reach me
-- discord: `@_zvivii`
+- discord: `@mxxlow`
 - github: [@tayenx3](https://github.com/tayenx3)
 - questions and requests are welcome
